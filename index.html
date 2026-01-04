@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Bulk Vegetable/Fruit Ordering</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🥦 Bulk Vegetable/Fruit Ordering Platform</h1>
+
+  <!-- Product Catalogue -->
+  <section>
+  <h2>Product Catalogue</h2>
+  <div id="products" class="product-container"></div>
+</section>
+
+
+  <!-- Place Order -->
+  <section>
+  <h2>Place Order</h2>
+
+  <div class="order-flex">
+
+    <!-- LEFT : ORDER DETAILS -->
+    <div class="order-left">
+      <input id="buyerName" placeholder="Buyer Name">
+      <input id="productName" placeholder="Product Name">
+      <input id="quantity" type="number" placeholder="Quantity (kg)">
+      <input id="address" placeholder="Delivery Address">
+      <button onclick="placeOrder()">Place Order</button>
+      <p id="orderMsg"></p>
+    </div>
+
+    <!-- RIGHT : IMAGE -->
+    <div class="order-right">
+      <img id="slideshow"
+      src="https://freshindiaorganics.com/cdn/shop/files/FIO_Banner3_2.jpg?v=1632811141"
+           alt="Fruits Image">
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- Track Order -->
+  <section>
+    <h2>Track Order</h2>
+    <input id="orderId" placeholder="Enter Order ID" >
+    <button onclick="trackOrder()">Track</button>
+    <p id="trackMsg"></p>
+  </section>
+
+  <!-- Admin Page -->
+  <section class="admin">
+  <h2>Admin Orders</h2>
+  <div id="adminOrders" class="admin-grid"></div>
+</section>
+
+
+  <script src="script.js"></script>
+</body>
+</html>
